@@ -1,0 +1,292 @@
+// ============================================
+// GDU TechStore - Hero Section
+// ============================================
+
+@import 'variables';
+@import 'mixins';
+
+.hero {
+  position: relative;
+  min-height: 600px;
+  background: $gradient-hero;
+  overflow: hidden;
+  @include flex-center;
+  padding: $spacing-20 0;
+
+  // Animated mesh background
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 50%, rgba(124, 58, 237, 0.15) 0%, transparent 60%),
+      radial-gradient(ellipse at 80% 20%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+      radial-gradient(ellipse at 60% 80%, rgba(245, 158, 11, 0.08) 0%, transparent 50%);
+    animation: meshMove 8s ease-in-out infinite alternate;
+  }
+
+  // Grid pattern overlay
+  &::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+    background-size: 60px 60px;
+    pointer-events: none;
+  }
+}
+
+.hero-content {
+  @include container;
+  position: relative;
+  z-index: 1;
+  @include flex(row, space-between, center);
+  gap: $spacing-12;
+
+  @include respond-to('tablet-down') {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.hero-text {
+  flex: 1;
+  animation: fadeIn 0.8s ease forwards;
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-2;
+    background: rgba(124, 58, 237, 0.15);
+    border: 1px solid rgba(124, 58, 237, 0.3);
+    border-radius: $radius-full;
+    padding: $spacing-2 $spacing-4;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    color: $color-accent;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: $spacing-6;
+
+    .badge-dot {
+      width: 6px;
+      height: 6px;
+      background: $color-accent;
+      border-radius: $radius-full;
+      animation: pulse-glow 1.5s infinite;
+    }
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.1;
+    margin-bottom: $spacing-6;
+
+    .hero-gradient {
+      @include gradient-text;
+      display: block;
+    }
+  }
+
+  p {
+    font-size: $font-size-lg;
+    color: $color-text-secondary;
+    max-width: 480px;
+    margin-bottom: $spacing-8;
+    line-height: 1.7;
+
+    @include respond-to('tablet-down') {
+      margin: 0 auto $spacing-8;
+    }
+  }
+
+  .hero-actions {
+    @include flex(row, flex-start, center);
+    gap: $spacing-4;
+
+    @include respond-to('tablet-down') {
+      justify-content: center;
+    }
+
+    @include respond-to('mobile') {
+      flex-direction: column;
+      align-items: stretch;
+
+      .btn { text-align: center; }
+    }
+  }
+
+  .btn-primary {
+    padding: $spacing-4 $spacing-8;
+    font-size: $font-size-base;
+  }
+
+  .btn-outline {
+    padding: $spacing-4 $spacing-8;
+    font-size: $font-size-base;
+  }
+}
+
+.hero-stats {
+  @include flex(row, flex-start, center);
+  gap: $spacing-8;
+  margin-top: $spacing-10;
+
+  @include respond-to('tablet-down') {
+    justify-content: center;
+  }
+
+  @include respond-to('mobile') {
+    gap: $spacing-6;
+  }
+
+  .stat {
+    .stat-number {
+      font-family: $font-display;
+      font-size: $font-size-2xl;
+      font-weight: $font-weight-extrabold;
+      @include gradient-text;
+    }
+    .stat-label {
+      font-size: $font-size-xs;
+      color: $color-text-muted;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+  }
+}
+
+// === Hero Visual ===
+.hero-visual {
+  position: relative;
+  flex-shrink: 0;
+  animation: float 4s ease-in-out infinite;
+
+  @include respond-to('tablet-down') {
+    max-width: 380px;
+    width: 100%;
+  }
+
+  .hero-card {
+    @include glass-card(0.08);
+    padding: $spacing-6;
+    border-radius: $radius-xl;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow: $shadow-lg, 0 0 80px rgba(124, 58, 237, 0.15);
+    max-width: 400px;
+    width: 100%;
+
+    img {
+      width: 100%;
+      border-radius: $radius-md;
+      object-fit: cover;
+      aspect-ratio: 4/3;
+    }
+
+    .hero-card-info {
+      margin-top: $spacing-4;
+
+      h4 {
+        font-size: $font-size-base;
+        margin-bottom: $spacing-2;
+        @include truncate(1);
+      }
+
+      .hero-card-price {
+        @include gradient-text;
+        font-size: $font-size-lg;
+        font-weight: $font-weight-bold;
+        font-family: $font-display;
+      }
+
+      .hero-card-badge {
+        display: inline-block;
+        background: rgba(16, 185, 129, 0.15);
+        color: $color-success;
+        border: 1px solid rgba(16, 185, 129, 0.3);
+        padding: $spacing-1 $spacing-3;
+        border-radius: $radius-full;
+        font-size: $font-size-xs;
+        font-weight: $font-weight-semibold;
+        margin-top: $spacing-3;
+      }
+    }
+  }
+
+  // Floating decorative elements
+  .hero-float-1,
+  .hero-float-2 {
+    position: absolute;
+    @include glass-card(0.1);
+    padding: $spacing-3 $spacing-4;
+    border-radius: $radius-md;
+    @include flex(row, flex-start, center);
+    gap: $spacing-2;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-semibold;
+    white-space: nowrap;
+    animation: floatReverse 5s ease-in-out infinite;
+  }
+
+  .hero-float-1 {
+    top: -20px;
+    right: -20px;
+    color: $color-success;
+    border-color: rgba(16, 185, 129, 0.3);
+    animation-delay: -2s;
+  }
+
+  .hero-float-2 {
+    bottom: -20px;
+    left: -20px;
+    color: $color-accent-2;
+    border-color: rgba(6, 182, 212, 0.3);
+  }
+}
+
+// === Promo Banner ===
+.promo-ticker {
+  background: $gradient-accent;
+  padding: $spacing-3 0;
+  overflow: hidden;
+  position: relative;
+
+  .ticker-track {
+    display: flex;
+    gap: $spacing-12;
+    animation: ticker 25s linear infinite;
+    white-space: nowrap;
+  }
+
+  .ticker-item {
+    display: inline-flex;
+    align-items: center;
+    gap: $spacing-3;
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: rgba(255, 255, 255, 0.9);
+    flex-shrink: 0;
+
+    svg, .ticker-icon {
+      font-size: 1rem;
+      opacity: 0.8;
+    }
+  }
+}
+
+@keyframes meshMove {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(30px, -20px) scale(1.05); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(8px) rotate(1deg); }
+}
+
+@keyframes ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

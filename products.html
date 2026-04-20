@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Danh mục sản phẩm GDU TechStore – Lọc và tìm kiếm laptop, điện thoại theo tên, danh mục và khoảng giá." />
+  <title>Sản phẩm – GDU TechStore</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" role="banner">
+    <div class="header-inner">
+
+      <a href="index.html" class="logo" aria-label="GDU TechStore - Trang chủ">
+        <div class="logo-icon">⚡</div>
+        <div class="logo-text">
+          <span class="brand-name">GDU TechStore</span>
+          <span class="brand-sub">Premium Technology</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="nav" role="navigation" aria-label="Menu chính">
+        <a href="index.html" class="nav-link">Trang chủ</a>
+        <a href="products.html" class="nav-link">Sản phẩm</a>
+        <a href="cart.html" class="nav-link">Giỏ hàng</a>
+        <a href="contact.html" class="nav-link">Liên hệ</a>
+        <a href="register.html" class="nav-link" style="background:var(--gradient-accent);color:#fff;border-radius:9999px">Đăng ký</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="search-bar" role="search">
+          <span class="search-icon">🔍</span>
+          <input
+            type="search"
+            class="search-bar-input"
+            id="header-search"
+            placeholder="Tìm kiếm..."
+            aria-label="Tìm kiếm sản phẩm"
+          />
+        </div>
+        <a href="cart.html" class="cart-btn" id="cart-btn" aria-label="Giỏ hàng">
+          🛒
+          <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <div class="container">
+        <h1>Tất cả sản phẩm</h1>
+        <p>Khám phá bộ sưu tập đầy đủ – Laptop & Điện thoại chính hãng</p>
+      </div>
+    </div>
+
+    <!-- ===== PRODUCTS LAYOUT ===== -->
+    <div class="products-layout" style="padding-top:2rem">
+
+      <!-- Sidebar Filter -->
+      <aside id="filter-sidebar" class="filter-sidebar" role="complementary" aria-label="Bộ lọc sản phẩm">
+        <h3>⚙ Bộ lọc</h3>
+
+        <!-- Category Filter -->
+        <div class="filter-group">
+          <label>Danh mục</label>
+          <div class="checkbox-group">
+            <label class="checkbox-item">
+              <input type="checkbox" id="filter-laptop" />
+              <span class="checkbox-label">💻 Laptop</span>
+            </label>
+            <label class="checkbox-item">
+              <input type="checkbox" id="filter-phone" />
+              <span class="checkbox-label">📱 Điện thoại</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Price Range Filter -->
+        <div class="filter-group">
+          <label>Khoảng giá</label>
+          <div class="price-range">
+            <div class="range-inputs">
+              <span style="font-size:0.75rem;color:var(--color-text-muted)">Tối đa:</span>
+              <span id="price-range-display" style="font-size:0.875rem;font-weight:600;color:var(--color-accent)">70.000.000 ₫</span>
+            </div>
+            <input
+              type="range"
+              id="price-range"
+              min="1000000"
+              max="70000000"
+              value="70000000"
+              step="500000"
+              aria-label="Khoảng giá tối đa"
+            />
+            <div class="range-labels">
+              <span>1 triệu</span>
+              <span>70 triệu</span>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn-apply-filter" id="btn-apply-filter">
+          ✓ Áp dụng bộ lọc
+        </button>
+        <button class="btn-reset-filter" id="btn-reset-filter">
+          ↺ Xóa bộ lọc
+        </button>
+      </aside>
+
+      <!-- Products Main -->
+      <section class="products-main" aria-label="Danh sách sản phẩm">
+
+        <!-- Toolbar -->
+        <div class="products-toolbar">
+          <div class="results-count">
+            Hiển thị <strong id="results-count">0</strong> sản phẩm
+          </div>
+
+          <div class="toolbar-right">
+            <!-- Mobile filter toggle -->
+            <button class="filter-toggle-btn" id="filter-toggle-btn" aria-expanded="false" aria-controls="filter-sidebar">
+              ⚙ Bộ lọc
+            </button>
+
+            <!-- Search -->
+            <div class="search-products" role="search">
+              <span class="search-icon" aria-hidden="true">🔍</span>
+              <input
+                type="search"
+                id="search-input"
+                placeholder="Tìm theo tên sản phẩm..."
+                aria-label="Tìm kiếm sản phẩm theo tên"
+              />
+            </div>
+
+            <!-- View Toggle -->
+            <div class="view-toggle" role="group" aria-label="Chế độ hiển thị">
+              <button class="view-btn active" id="view-grid" aria-label="Dạng lưới" title="Dạng lưới">⊞</button>
+              <button class="view-btn" id="view-list" aria-label="Dạng danh sách" title="Dạng danh sách">☰</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div
+          id="products-grid"
+          class="products-grid"
+          aria-live="polite"
+          aria-label="Danh sách sản phẩm"
+          style="min-height:400px"
+        >
+          <!-- Rendered by products.js -->
+        </div>
+
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon">⚡</div>
+          <span class="brand-name">GDU TechStore</span>
+        </div>
+        <p>Cửa hàng công nghệ uy tín hàng đầu Việt Nam.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Sản phẩm</h4>
+        <ul>
+          <li><a href="products.html">💻 Laptop</a></li>
+          <li><a href="products.html">📱 Điện thoại</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="contact.html">📞 Liên hệ</a></li>
+          <li><a href="#">🔄 Đổi trả</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Về chúng tôi</h4>
+        <ul>
+          <li><a href="#">🏢 Giới thiệu</a></li>
+          <li><a href="#">💼 Tuyển dụng</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>© 2025 <span>GDU TechStore</span>. Bảo lưu mọi quyền.</p>
+        <nav class="footer-bottom-links"><a href="#">Chính sách bảo mật</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/products.js"></script>
+
+</body>
+</html>

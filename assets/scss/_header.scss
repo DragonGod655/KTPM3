@@ -1,0 +1,272 @@
+// ============================================
+// GDU TechStore - Header Styles
+// ============================================
+
+@import 'variables';
+@import 'mixins';
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: $z-header;
+  background: rgba(13, 13, 26, 0.85);
+  -webkit-backdrop-filter: blur(24px); // Vendor prefix first
+  backdrop-filter: blur(24px);
+  border-bottom: 1px solid $color-border;
+  transition: all $transition-base;
+
+  &.scrolled {
+    background: rgba(13, 13, 26, 0.98);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+  }
+}
+
+.header-inner {
+  @include container;
+  @include flex(row, space-between, center);
+  height: 72px;
+  gap: $spacing-6;
+}
+
+// === Logo ===
+.logo {
+  @include flex(row, flex-start, center);
+  gap: $spacing-3;
+  text-decoration: none;
+  flex-shrink: 0;
+
+  &-icon {
+    width: 40px;
+    height: 40px;
+    background: $gradient-accent;
+    border-radius: $radius-md;
+    @include flex-center;
+    font-size: 1.2rem;
+    animation: pulse-glow 3s infinite;
+  }
+
+  &-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.1;
+
+    .brand-name {
+      font-family: $font-display;
+      font-size: $font-size-lg;
+      font-weight: $font-weight-extrabold;
+      @include gradient-text;
+    }
+
+    .brand-sub {
+      font-size: $font-size-xs;
+      color: $color-text-muted;
+      font-weight: $font-weight-medium;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+  }
+}
+
+// === Navigation ===
+.nav {
+  @include flex(row, center, center);
+  gap: $spacing-1;
+
+  @include respond-to('tablet-down') {
+    position: fixed;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: rgba(13, 13, 26, 0.98);
+    -webkit-backdrop-filter: blur(24px); // Vendor prefix first
+    backdrop-filter: blur(24px);
+    flex-direction: column;
+    padding: $spacing-6;
+    gap: $spacing-2;
+    border-bottom: 1px solid $color-border;
+    transform: translateY(-100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: all $transition-slow;
+
+    &.nav-open {
+      transform: translateY(0);
+      opacity: 1;
+      pointer-events: all;
+    }
+  }
+}
+
+.nav-link {
+  padding: $spacing-2 $spacing-4;
+  border-radius: $radius-full;
+  color: $color-text-secondary;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  text-decoration: none;
+  transition: all $transition-fast;
+  white-space: nowrap;
+  position: relative;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 2px;
+    background: $gradient-accent;
+    border-radius: $radius-full;
+    transition: width $transition-base;
+  }
+
+  &:hover,
+  &.active {
+    color: $color-text-primary;
+    background: rgba(124, 58, 237, 0.1);
+
+    &::after { width: 60%; }
+  }
+
+  @include respond-to('tablet-down') {
+    padding: $spacing-3 $spacing-6;
+    width: 100%;
+    text-align: center;
+    border-radius: $radius-md;
+    font-size: $font-size-base;
+  }
+}
+
+// === Header Right Controls ===
+.header-right {
+  @include flex(row, flex-end, center);
+  gap: $spacing-3;
+}
+
+// === Search Bar ===
+.search-bar {
+  position: relative;
+  @include respond-to('mobile') {
+    display: none;
+  }
+
+  &-input {
+    background: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-full;
+    padding: $spacing-2 $spacing-4 $spacing-2 $spacing-10;
+    color: $color-text-primary;
+    font-size: $font-size-sm;
+    width: 220px;
+    transition: all $transition-base;
+
+    &::placeholder { color: $color-text-muted; }
+
+    &:focus {
+      outline: none;
+      border-color: $color-accent;
+      background: $color-surface-2;
+      width: 280px;
+      box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+    }
+  }
+
+  .search-icon {
+    position: absolute;
+    left: $spacing-3;
+    top: 50%;
+    transform: translateY(-50%);
+    color: $color-text-muted;
+    font-size: $font-size-sm;
+    pointer-events: none;
+  }
+}
+
+// === Cart Button ===
+.cart-btn {
+  @include flex-center;
+  position: relative;
+  width: 44px;
+  height: 44px;
+  border-radius: $radius-md;
+  background: $color-surface;
+  border: 1px solid $color-border;
+  color: $color-text-secondary;
+  font-size: $font-size-lg;
+  text-decoration: none;
+  transition: all $transition-base;
+  flex-shrink: 0;
+
+  &:hover {
+    background: rgba(124, 58, 237, 0.15);
+    border-color: $color-accent;
+    color: $color-accent;
+    transform: translateY(-2px);
+  }
+
+  .cart-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    background: $gradient-accent;
+    color: #fff;
+    font-size: $font-size-xs;
+    font-weight: $font-weight-bold;
+    min-width: 20px;
+    height: 20px;
+    border-radius: $radius-full;
+    @include flex-center;
+    padding: 0 $spacing-1;
+    border: 2px solid $color-bg-primary;
+    transition: transform $transition-fast;
+
+    &.bump {
+      animation: bump 0.3s ease;
+    }
+  }
+}
+
+// === Hamburger ===
+.hamburger {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  cursor: pointer;
+  display: none; // Hidden by default; shown on tablet-down below
+  transition: all $transition-base;
+
+  span {
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: $color-text-secondary;
+    border-radius: $radius-full;
+    transition: all $transition-base;
+  }
+
+  &.open {
+    background: rgba(124, 58, 237, 0.15);
+    border-color: $color-accent;
+
+    span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  }
+
+  @include respond-to('tablet-down') {
+    display: flex; // Override display:none for tablet and mobile
+  }
+}
+
+@keyframes bump {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.4); }
+  100% { transform: scale(1); }
+}

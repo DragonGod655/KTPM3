@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Chi tiết sản phẩm – GDU TechStore. Xem thông tin đầy đủ, thêm vào giỏ hàng." />
+  <title>Chi tiết sản phẩm – GDU TechStore</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" role="banner">
+    <div class="header-inner">
+
+      <a href="index.html" class="logo" aria-label="GDU TechStore - Trang chủ">
+        <div class="logo-icon">⚡</div>
+        <div class="logo-text">
+          <span class="brand-name">GDU TechStore</span>
+          <span class="brand-sub">Premium Technology</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="nav" role="navigation" aria-label="Menu chính">
+        <a href="index.html" class="nav-link">Trang chủ</a>
+        <a href="products.html" class="nav-link">Sản phẩm</a>
+        <a href="cart.html" class="nav-link">Giỏ hàng</a>
+        <a href="contact.html" class="nav-link">Liên hệ</a>
+        <a href="register.html" class="nav-link" style="background:var(--gradient-accent);color:#fff;border-radius:9999px">Đăng ký</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="search-bar" role="search">
+          <span class="search-icon">🔍</span>
+          <input type="search" class="search-bar-input" id="header-search" placeholder="Tìm kiếm..." aria-label="Tìm kiếm" />
+        </div>
+        <a href="cart.html" class="cart-btn" id="cart-btn" aria-label="Giỏ hàng">
+          🛒
+          <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <section class="detail-section">
+      <div class="container" style="padding-top:2rem;padding-bottom:4rem">
+
+        <!-- Breadcrumb -->
+        <nav class="breadcrumb" aria-label="Đường dẫn">
+          <a href="index.html">🏠 Trang chủ</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <a href="products.html">Sản phẩm</a>
+          <span class="sep" aria-hidden="true">›</span>
+          <span id="breadcrumb-product" aria-current="page">Đang tải...</span>
+        </nav>
+
+        <!-- Product Detail Layout -->
+        <div class="detail-layout">
+
+          <!-- Gallery -->
+          <aside class="detail-gallery" aria-label="Hình ảnh sản phẩm">
+            <div class="main-image">
+              <img
+                id="detail-main-img"
+                src="https://placehold.co/600x450/1a1a35/7c3aed?text=Loading..."
+                alt="Hình sản phẩm"
+                loading="eager"
+              />
+            </div>
+          </aside>
+
+          <!-- Product Info -->
+          <article class="detail-info" aria-label="Thông tin sản phẩm">
+
+            <div id="detail-category" class="detail-category"></div>
+
+            <h1 id="detail-title" style="color:var(--color-text-primary)">Đang tải...</h1>
+
+            <div id="detail-rating" class="detail-rating"></div>
+
+            <div id="detail-price" class="detail-price"></div>
+
+            <div id="detail-stock" class="detail-stock">
+              <div class="stock-dot"></div>
+              <span>Đang kiểm tra kho...</span>
+            </div>
+
+            <p id="detail-description" class="detail-description"></p>
+
+            <!-- Add to Cart Section -->
+            <div class="add-to-cart-section">
+              <div class="qty-control" role="group" aria-label="Chọn số lượng">
+                <button id="qty-minus" aria-label="Giảm số lượng" disabled>−</button>
+                <span id="qty-val" class="qty-val" aria-live="polite">1</span>
+                <button id="qty-plus" aria-label="Tăng số lượng">+</button>
+              </div>
+              <button id="btn-add-to-cart" class="btn-add-to-cart" aria-label="Thêm vào giỏ hàng">
+                🛒 Thêm vào giỏ hàng
+              </button>
+            </div>
+
+            <!-- Specs -->
+            <section class="specs-section" aria-labelledby="specs-heading">
+              <h3 id="specs-heading">📋 Thông số kỹ thuật</h3>
+              <div id="detail-specs" class="specs-table">
+                <!-- Rendered by detail.js -->
+              </div>
+            </section>
+
+          </article>
+
+        </div>
+
+        <!-- Related Products -->
+        <section style="margin-top:4rem" aria-labelledby="related-heading">
+          <div class="section-title" style="text-align:left;margin-bottom:1.5rem">
+            <h2 id="related-heading" style="font-size:1.5rem">Sản phẩm tương tự</h2>
+          </div>
+          <div id="related-products" class="products-grid" aria-label="Sản phẩm liên quan">
+            <!-- Rendered by detail.js -->
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon">⚡</div>
+          <span class="brand-name">GDU TechStore</span>
+        </div>
+        <p>Cửa hàng công nghệ uy tín hàng đầu Việt Nam.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Sản phẩm</h4>
+        <ul>
+          <li><a href="products.html">💻 Laptop</a></li>
+          <li><a href="products.html">📱 Điện thoại</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="contact.html">📞 Liên hệ</a></li>
+          <li><a href="#">🔄 Đổi trả</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Về chúng tôi</h4>
+        <ul>
+          <li><a href="#">🏢 Giới thiệu</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>© 2025 <span>GDU TechStore</span>. Bảo lưu mọi quyền.</p>
+        <nav class="footer-bottom-links"><a href="#">Chính sách bảo mật</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/detail.js"></script>
+
+</body>
+</html>

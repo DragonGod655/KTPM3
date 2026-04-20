@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "name": "MacBook Pro 14\" M3 Pro",
+    "category": "laptop",
+    "price": 52990000,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80",
+    "description": "MacBook Pro 14 inch với chip M3 Pro mạnh mẽ, màn hình Liquid Retina XDR sắc nét, hiệu năng vượt trội cho công việc chuyên nghiệp.",
+    "specs": {
+      "CPU": "Apple M3 Pro (12-core)",
+      "RAM": "18GB Unified Memory",
+      "Storage": "512GB SSD",
+      "Display": "14.2\" Liquid Retina XDR",
+      "Battery": "18 giờ",
+      "OS": "macOS Sonoma"
+    },
+    "stock": 12,
+    "rating": 4.9,
+    "sold": 87
+  },
+  {
+    "id": 2,
+    "name": "Dell XPS 15 9530",
+    "category": "laptop",
+    "price": 42500000,
+    "image": "https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&q=80",
+    "description": "Dell XPS 15 với màn hình OLED 3.5K tuyệt đẹp, hiệu năng đỉnh cao với Intel Core i9 thế hệ 13, lý tưởng cho sáng tạo nội dung.",
+    "specs": {
+      "CPU": "Intel Core i9-13900H",
+      "RAM": "32GB DDR5",
+      "Storage": "1TB NVMe SSD",
+      "Display": "15.6\" OLED 3.5K",
+      "Battery": "13 giờ",
+      "OS": "Windows 11 Pro"
+    },
+    "stock": 8,
+    "rating": 4.7,
+    "sold": 124
+  },
+  {
+    "id": 3,
+    "name": "ASUS ROG Zephyrus G14",
+    "category": "laptop",
+    "price": 38900000,
+    "image": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600&q=80",
+    "description": "Laptop gaming siêu mỏng nhẹ với AMD Ryzen 9, RTX 4060, màn hình 165Hz – chiến game mọi thể loại.",
+    "specs": {
+      "CPU": "AMD Ryzen 9 7940HS",
+      "RAM": "16GB DDR5",
+      "Storage": "1TB SSD",
+      "Display": "14\" QHD+ 165Hz",
+      "GPU": "RTX 4060 8GB",
+      "OS": "Windows 11 Home"
+    },
+    "stock": 15,
+    "rating": 4.8,
+    "sold": 203
+  },
+  {
+    "id": 4,
+    "name": "Lenovo ThinkPad X1 Carbon Gen 11",
+    "category": "laptop",
+    "price": 35200000,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&q=80",
+    "description": "ThinkPad X1 Carbon huyền thoại – nhẹ chỉ 1.12kg, bền bỉ tiêu chuẩn quân sự, pin cực trâu 15 giờ.",
+    "specs": {
+      "CPU": "Intel Core i7-1365U",
+      "RAM": "16GB LPDDR5",
+      "Storage": "512GB SSD",
+      "Display": "14\" 2.8K OLED",
+      "Battery": "15 giờ",
+      "OS": "Windows 11 Pro"
+    },
+    "stock": 6,
+    "rating": 4.6,
+    "sold": 78
+  },
+  {
+    "id": 5,
+    "name": "HP Spectre x360 16",
+    "category": "laptop",
+    "price": 39800000,
+    "image": "https://images.unsplash.com/photo-1525547719571-a2d4ac8945e2?w=600&q=80",
+    "description": "Laptop 2-in-1 cao cấp với màn hình cảm ứng OLED 4K, thiết kế sang trọng, bút HP Tilt Pen đi kèm.",
+    "specs": {
+      "CPU": "Intel Core i7-13700H",
+      "RAM": "16GB DDR5",
+      "Storage": "1TB SSD",
+      "Display": "16\" 4K OLED Cảm ứng",
+      "Battery": "17 giờ",
+      "OS": "Windows 11 Home"
+    },
+    "stock": 5,
+    "rating": 4.5,
+    "sold": 56
+  },
+  {
+    "id": 6,
+    "name": "Acer Swift X SFX14",
+    "category": "laptop",
+    "price": 22900000,
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&q=80",
+    "description": "Laptop mỏng nhẹ hiệu năng mạnh với AMD Ryzen 7, màn hình 2.8K 90Hz, thiết kế kim loại bền đẹp.",
+    "specs": {
+      "CPU": "AMD Ryzen 7 7745HX",
+      "RAM": "16GB DDR5",
+      "Storage": "512GB SSD",
+      "Display": "14.5\" 2.8K 90Hz",
+      "Battery": "12 giờ",
+      "OS": "Windows 11 Home"
+    },
+    "stock": 20,
+    "rating": 4.4,
+    "sold": 167
+  },
+  {
+    "id": 7,
+    "name": "MSI Raider GE78 HX",
+    "category": "laptop",
+    "price": 69900000,
+    "image": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&q=80",
+    "description": "Laptop gaming flagship RTX 4090 – sức mạnh không giới hạn, màn hình Mini LED 240Hz đỉnh cao.",
+    "specs": {
+      "CPU": "Intel Core i9-14900HX",
+      "RAM": "64GB DDR5",
+      "Storage": "2TB SSD",
+      "Display": "17.3\" Mini LED 240Hz",
+      "GPU": "RTX 4090 16GB",
+      "OS": "Windows 11 Home"
+    },
+    "stock": 3,
+    "rating": 5.0,
+    "sold": 34
+  },
+  {
+    "id": 8,
+    "name": "ASUS VivoBook 15X OLED",
+    "category": "laptop",
+    "price": 18500000,
+    "image": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=600&q=80",
+    "description": "Laptop văn phòng tầm trung với màn hình OLED sống động, Intel Core i5 thế hệ 13, phù hợp học tập và làm việc.",
+    "specs": {
+      "CPU": "Intel Core i5-13500H",
+      "RAM": "8GB DDR4",
+      "Storage": "512GB SSD",
+      "Display": "15.6\" OLED FHD",
+      "Battery": "10 giờ",
+      "OS": "Windows 11 Home"
+    },
+    "stock": 25,
+    "rating": 4.3,
+    "sold": 289
+  },
+  {
+    "id": 9,
+    "name": "MacBook Air M3",
+    "category": "laptop",
+    "price": 29990000,
+    "image": "https://images.unsplash.com/photo-1484788984921-03950022c9ef?w=600&q=80",
+    "description": "MacBook Air mỏng nhất từ trước đến nay với chip M3, không quạt tản nhiệt, pin 18 giờ – hoàn hảo cho di động.",
+    "specs": {
+      "CPU": "Apple M3 (8-core)",
+      "RAM": "8GB Unified Memory",
+      "Storage": "256GB SSD",
+      "Display": "13.6\" Liquid Retina",
+      "Battery": "18 giờ",
+      "OS": "macOS Sonoma"
+    },
+    "stock": 18,
+    "rating": 4.8,
+    "sold": 412
+  },
+  {
+    "id": 10,
+    "name": "Lenovo IdeaPad Slim 5",
+    "category": "laptop",
+    "price": 15900000,
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=600&q=80",
+    "description": "Laptop sinh viên tốt nhất phân khúc tầm trung – AMD Ryzen 5, màn hình 2.8K, giá hợp lý.",
+    "specs": {
+      "CPU": "AMD Ryzen 5 7530U",
+      "RAM": "8GB DDR4",
+      "Storage": "512GB SSD",
+      "Display": "14\" 2.8K IPS",
+      "Battery": "12 giờ",
+      "OS": "Windows 11 Home"
+    },
+    "stock": 30,
+    "rating": 4.2,
+    "sold": 534
+  },
+  {
+    "id": 11,
+    "name": "iPhone 15 Pro Max 256GB",
+    "category": "phone",
+    "price": 34990000,
+    "image": "https://images.unsplash.com/photo-1695048133142-1a20484d2569?w=600&q=80",
+    "description": "iPhone 15 Pro Max với chip A17 Pro, camera 48MP ProRAW, kết nối USB-C, khung titan cao cấp.",
+    "specs": {
+      "Chip": "A17 Pro",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Display": "6.7\" Super Retina XDR ProMotion 120Hz",
+      "Camera": "48MP Main + 12MP Ultra Wide + 12MP 5x Optical Zoom",
+      "Battery": "4422mAh"
+    },
+    "stock": 20,
+    "rating": 4.9,
+    "sold": 678
+  },
+  {
+    "id": 12,
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "phone",
+    "price": 31990000,
+    "image": "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=600&q=80",
+    "description": "Galaxy S24 Ultra với bút S Pen tích hợp, camera 200MP, AI Galaxy siêu thông minh, pin 5000mAh.",
+    "specs": {
+      "Chip": "Snapdragon 8 Gen 3",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Display": "6.8\" Dynamic AMOLED 2X 120Hz",
+      "Camera": "200MP Main + 50MP 5x Zoom + 10MP 3x + 12MP Ultra Wide",
+      "Battery": "5000mAh"
+    },
+    "stock": 15,
+    "rating": 4.8,
+    "sold": 543
+  },
+  {
+    "id": 13,
+    "name": "Google Pixel 8 Pro",
+    "category": "phone",
+    "price": 23990000,
+    "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=600&q=80",
+    "description": "Pixel 8 Pro với chip Tensor G3, AI tiên tiến nhất, camera tốt nhất trong phân khúc, cập nhật 7 năm.",
+    "specs": {
+      "Chip": "Google Tensor G3",
+      "RAM": "12GB",
+      "Storage": "128GB",
+      "Display": "6.7\" LTPO OLED 120Hz",
+      "Camera": "50MP Main + 48MP Telephoto 5x + 48MP Ultra Wide",
+      "Battery": "5050mAh"
+    },
+    "stock": 10,
+    "rating": 4.7,
+    "sold": 234
+  },
+  {
+    "id": 14,
+    "name": "Xiaomi 14 Ultra",
+    "category": "phone",
+    "price": 28500000,
+    "image": "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=600&q=80",
+    "description": "Flagship Xiaomi hợp tác Leica, camera vật lý dạng ống kính có thể hoán đổi, Snapdragon 8 Gen 3.",
+    "specs": {
+      "Chip": "Snapdragon 8 Gen 3",
+      "RAM": "16GB",
+      "Storage": "512GB",
+      "Display": "6.73\" LTPO AMOLED 120Hz",
+      "Camera": "50MP Leica Main + 50MP Ultra Wide + 50MP 3.2x + 50MP 5x",
+      "Battery": "5000mAh"
+    },
+    "stock": 7,
+    "rating": 4.8,
+    "sold": 189
+  },
+  {
+    "id": 15,
+    "name": "OPPO Find X7 Ultra",
+    "category": "phone",
+    "price": 26990000,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=80",
+    "description": "OPPO Find X7 Ultra hợp tác Hasselblad, camera flagship, sạc nhanh 100W, thiết kế sang trọng.",
+    "specs": {
+      "Chip": "Snapdragon 8 Gen 3",
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Display": "6.82\" LTPO AMOLED 120Hz",
+      "Camera": "50MP Hasselblad Main + 50MP Periscope 6x + 50MP Ultra Wide + 50MP 3x",
+      "Battery": "5000mAh"
+    },
+    "stock": 9,
+    "rating": 4.7,
+    "sold": 145
+  },
+  {
+    "id": 16,
+    "name": "Samsung Galaxy A55 5G",
+    "category": "phone",
+    "price": 9490000,
+    "image": "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=600&q=80",
+    "description": "Galaxy A55 tầm trung tốt nhất – thiết kế cao cấp, màn hình Super AMOLED 120Hz, camera 50MP.",
+    "specs": {
+      "Chip": "Exynos 1480",
+      "RAM": "8GB",
+      "Storage": "128GB",
+      "Display": "6.6\" Super AMOLED 120Hz",
+      "Camera": "50MP Main + 12MP Ultra Wide + 5MP Macro",
+      "Battery": "5000mAh"
+    },
+    "stock": 35,
+    "rating": 4.5,
+    "sold": 892
+  },
+  {
+    "id": 17,
+    "name": "iPhone 15 128GB",
+    "category": "phone",
+    "price": 22990000,
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80",
+    "description": "iPhone 15 tiêu chuẩn với những cải tiến quan trọng: Dynamic Island, camera 48MP, USB-C.",
+    "specs": {
+      "Chip": "A16 Bionic",
+      "RAM": "6GB",
+      "Storage": "128GB",
+      "Display": "6.1\" Super Retina XDR",
+      "Camera": "48MP Main + 12MP Ultra Wide",
+      "Battery": "3877mAh"
+    },
+    "stock": 22,
+    "rating": 4.7,
+    "sold": 734
+  },
+  {
+    "id": 18,
+    "name": "Xiaomi Redmi Note 13 Pro+",
+    "category": "phone",
+    "price": 8990000,
+    "image": "https://images.unsplash.com/photo-1574944985070-8f3ebc6b79d2?w=600&q=80",
+    "description": "Redmi Note 13 Pro+ với camera 200MP, sạc siêu nhanh 120W, màn hình cong AMOLED tuyệt đẹp.",
+    "specs": {
+      "Chip": "MediaTek Dimensity 7200 Ultra",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Display": "6.67\" AMOLED Cong 120Hz",
+      "Camera": "200MP Main + 8MP Ultra Wide + 2MP Macro",
+      "Battery": "5000mAh"
+    },
+    "stock": 40,
+    "rating": 4.4,
+    "sold": 1203
+  },
+  {
+    "id": 19,
+    "name": "vivo X100 Pro",
+    "category": "phone",
+    "price": 22500000,
+    "image": "https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=600&q=80",
+    "description": "vivo X100 Pro hợp tác Zeiss, camera periscope 100x zoom, Dimensity 9300 mạnh nhất thị trường.",
+    "specs": {
+      "Chip": "MediaTek Dimensity 9300",
+      "RAM": "16GB",
+      "Storage": "256GB",
+      "Display": "6.78\" AMOLED 120Hz",
+      "Camera": "50MP Zeiss Main + 50MP Ultra Wide + 50MP Periscope 100x",
+      "Battery": "5400mAh"
+    },
+    "stock": 11,
+    "rating": 4.6,
+    "sold": 267
+  },
+  {
+    "id": 20,
+    "name": "OnePlus 12 256GB",
+    "category": "phone",
+    "price": 19990000,
+    "image": "https://images.unsplash.com/photo-1585060544812-6b45742d762f?w=600&q=80",
+    "description": "OnePlus 12 với Snapdragon 8 Gen 3, sạc nhanh nhất 100W + sạc không dây 50W, AMOLED 4K.",
+    "specs": {
+      "Chip": "Snapdragon 8 Gen 3",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Display": "6.82\" 4K AMOLED 120Hz",
+      "Camera": "50MP Hasselblad Main + 48MP Ultra Wide + 64MP 3x Periscope",
+      "Battery": "5400mAh"
+    },
+    "stock": 14,
+    "rating": 4.6,
+    "sold": 345
+  }
+]

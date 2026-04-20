@@ -1,0 +1,20 @@
+// ============================================
+// GDU TechStore - SCSS Main Entry Point
+// ============================================
+//
+// Import Order:
+// 1. Variables  - Design tokens
+// 2. Mixins     - Reusable functions
+// 3. Base       - Reset + global styles
+// 4. Components - Feature-specific styles
+// ============================================
+
+@import 'variables';
+@import 'mixins';
+@import 'base';
+@import 'header';
+@import 'hero';
+@import 'products';
+@import 'footer';
+@import 'cart';
+@import 'contact';

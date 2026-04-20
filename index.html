@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GDU TechStore – Cửa hàng công nghệ hàng đầu. Laptop, điện thoại chính hãng, giá tốt nhất, giao hàng toàn quốc." />
+  <title>GDU TechStore – Công nghệ đỉnh cao</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" role="banner">
+    <div class="header-inner">
+
+      <a href="index.html" class="logo" aria-label="GDU TechStore - Trang chủ">
+        <div class="logo-icon" aria-hidden="true">⚡</div>
+        <div class="logo-text">
+          <span class="brand-name">GDU TechStore</span>
+          <span class="brand-sub">Premium Technology</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="nav" role="navigation" aria-label="Menu chính">
+        <a href="index.html" class="nav-link">Trang chủ</a>
+        <a href="products.html" class="nav-link">Sản phẩm</a>
+        <a href="cart.html" class="nav-link">Giỏ hàng</a>
+        <a href="contact.html" class="nav-link">Liên hệ</a>
+        <a href="register.html" class="nav-link" style="background:var(--gradient-accent);color:#fff;border-radius:9999px">Đăng ký</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="search-bar" role="search">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            class="search-bar-input"
+            id="header-search"
+            placeholder="Tìm kiếm sản phẩm..."
+            aria-label="Tìm kiếm sản phẩm"
+          />
+        </div>
+        <a href="cart.html" class="cart-btn" id="cart-btn" aria-label="Giỏ hàng">
+          🛒
+          <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" aria-label="Banner khuyến mãi">
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <div class="hero-badge">
+            <span class="badge-dot"></span>
+            🔥 Flash Sale – Đến 50% OFF
+          </div>
+
+          <h1>
+            Công nghệ đỉnh cao<br/>
+            <span class="hero-gradient">Giá không tưởng</span>
+          </h1>
+
+          <p>
+            Khám phá hàng ngàn sản phẩm công nghệ chính hãng từ các thương hiệu hàng đầu thế giới. Bảo hành chính hãng, giao hàng siêu tốc toàn quốc.
+          </p>
+
+          <div class="hero-actions">
+            <a href="products.html" class="btn-primary" id="hero-shop-btn">
+              🛍 Mua sắm ngay
+            </a>
+            <a href="contact.html" class="btn-outline" id="hero-contact-btn">
+              📞 Tư vấn miễn phí
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <div class="stat-number">500+</div>
+              <div class="stat-label">Sản phẩm</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">50K+</div>
+              <div class="stat-label">Khách hàng</div>
+            </div>
+            <div class="stat">
+              <div class="stat-number">4.9★</div>
+              <div class="stat-label">Đánh giá</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img
+              id="hero-product-img"
+              src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&q=80"
+              alt="Sản phẩm nổi bật"
+              loading="eager"
+              onerror="this.src='https://placehold.co/400x300/1a1a35/7c3aed?text=GDU+Store'"
+            />
+            <div class="hero-card-info">
+              <h4 id="hero-product-title">MacBook Pro 14" M3 Pro</h4>
+              <div class="hero-card-price" id="hero-product-price">52.990.000 ₫</div>
+              <span class="hero-card-badge">✅ Còn hàng</span>
+            </div>
+          </div>
+          <div class="hero-float-1">✅ Bảo hành 12 tháng</div>
+          <div class="hero-float-2">🚀 Giao hàng 2h</div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Promo Ticker -->
+    <div class="promo-ticker" role="marquee" aria-label="Thông báo khuyến mãi">
+      <div class="ticker-track">
+        <span class="ticker-item">🎁 Tặng tai nghe khi mua MacBook</span>
+        <span class="ticker-item">⚡ Flash Sale mỗi ngày 12:00</span>
+        <span class="ticker-item">🚚 Miễn phí vận chuyển đơn từ 500K</span>
+        <span class="ticker-item">🛡 Bảo hành 24 tháng chính hãng</span>
+        <span class="ticker-item">💳 Trả góp 0% lãi suất 12 tháng</span>
+        <span class="ticker-item">🎁 Tặng tai nghe khi mua MacBook</span>
+        <span class="ticker-item">⚡ Flash Sale mỗi ngày 12:00</span>
+        <span class="ticker-item">🚚 Miễn phí vận chuyển đơn từ 500K</span>
+        <span class="ticker-item">🛡 Bảo hành 24 tháng chính hãng</span>
+        <span class="ticker-item">💳 Trả góp 0% lãi suất 12 tháng</span>
+      </div>
+    </div>
+
+    <!-- ===== LATEST PRODUCTS ===== -->
+    <section class="products-section" aria-labelledby="products-heading">
+      <div class="container">
+
+        <div class="section-title">
+          <h2 id="products-heading">Sản phẩm mới nhất</h2>
+          <p>Khám phá những sản phẩm công nghệ mới nhất với công nghệ tiên tiến nhất</p>
+        </div>
+
+        <div
+          id="products-grid-home"
+          class="products-grid"
+          aria-label="Danh sách sản phẩm mới nhất"
+          aria-live="polite"
+        >
+          <!-- Products rendered by home.js -->
+        </div>
+
+        <div style="text-align:center;margin-top:3rem">
+          <a href="products.html" class="btn-primary" id="view-all-btn" style="font-size:1rem;padding:1rem 2.5rem">
+            Xem tất cả sản phẩm →
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== FEATURES SECTION ===== -->
+    <section aria-labelledby="features-heading" style="background:var(--color-bg-primary)">
+      <div class="container">
+
+        <div class="section-title">
+          <h2 id="features-heading">Tại sao chọn GDU TechStore?</h2>
+          <p>Chúng tôi cam kết mang đến trải nghiệm mua sắm tốt nhất</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem">
+
+          <article style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:16px;padding:2rem;text-align:center;transition:all 0.25s ease"
+            onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(124,58,237,0.3)'"
+            onmouseout="this.style.transform='';this.style.borderColor=''"
+          >
+            <div style="font-size:2.5rem;margin-bottom:1rem">🏪</div>
+            <h3 style="font-size:1rem;margin-bottom:0.5rem">Hàng chính hãng 100%</h3>
+            <p style="font-size:0.875rem">Cam kết sản phẩm chính hãng, có tem bảo hành đầy đủ</p>
+          </article>
+
+          <article style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:16px;padding:2rem;text-align:center;transition:all 0.25s ease"
+            onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(124,58,237,0.3)'"
+            onmouseout="this.style.transform='';this.style.borderColor=''"
+          >
+            <div style="font-size:2.5rem;margin-bottom:1rem">🚀</div>
+            <h3 style="font-size:1rem;margin-bottom:0.5rem">Giao hàng siêu tốc</h3>
+            <p style="font-size:0.875rem">Giao hàng trong 2 giờ tại TP.HCM, toàn quốc 1-3 ngày</p>
+          </article>
+
+          <article style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:16px;padding:2rem;text-align:center;transition:all 0.25s ease"
+            onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(124,58,237,0.3)'"
+            onmouseout="this.style.transform='';this.style.borderColor=''"
+          >
+            <div style="font-size:2.5rem;margin-bottom:1rem">🛡</div>
+            <h3 style="font-size:1rem;margin-bottom:0.5rem">Bảo hành 24 tháng</h3>
+            <p style="font-size:0.875rem">Bảo hành chính hãng, hỗ trợ kỹ thuật 24/7</p>
+          </article>
+
+          <article style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:16px;padding:2rem;text-align:center;transition:all 0.25s ease"
+            onmouseover="this.style.transform='translateY(-6px)';this.style.borderColor='rgba(124,58,237,0.3)'"
+            onmouseout="this.style.transform='';this.style.borderColor=''"
+          >
+            <div style="font-size:2.5rem;margin-bottom:1rem">💳</div>
+            <h3 style="font-size:1rem;margin-bottom:0.5rem">Trả góp 0% lãi</h3>
+            <p style="font-size:0.875rem">Hỗ trợ trả góp 0% lãi suất lên đến 24 tháng</p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+
+    <div class="footer-top">
+
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon">⚡</div>
+          <span class="brand-name">GDU TechStore</span>
+        </div>
+        <p>Cửa hàng công nghệ uy tín hàng đầu Việt Nam. Chuyên cung cấp laptop, điện thoại và thiết bị công nghệ chính hãng.</p>
+        <address class="contact-info" style="font-style:normal">
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <span>268 Lý Thường Kiệt, P.14, Q.10, TP.HCM</span>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <a href="tel:1900636465" style="color:inherit">1900 636 465</a>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">✉</div>
+            <a href="mailto:support@gdutechstore.vn" style="color:inherit">support@gdutechstore.vn</a>
+          </div>
+        </address>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+          <a href="#" class="social-link" aria-label="TikTok">𝒕</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Sản phẩm</h4>
+        <ul>
+          <li><a href="products.html?cat=laptop">💻 Laptop</a></li>
+          <li><a href="products.html?cat=phone">📱 Điện thoại</a></li>
+          <li><a href="products.html">⌨ Phụ kiện</a></li>
+          <li><a href="products.html">🖥 Màn hình</a></li>
+          <li><a href="products.html">🖱 Chuột & Bàn phím</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="contact.html">📞 Liên hệ</a></li>
+          <li><a href="#">❓ FAQ</a></li>
+          <li><a href="#">🔄 Chính sách đổi trả</a></li>
+          <li><a href="#">🚚 Vận chuyển</a></li>
+          <li><a href="#">🛡 Bảo hành</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Về chúng tôi</h4>
+        <ul>
+          <li><a href="#">🏢 Giới thiệu</a></li>
+          <li><a href="#">📰 Tin tức</a></li>
+          <li><a href="#">💼 Tuyển dụng</a></li>
+          <li><a href="#">🤝 Đối tác</a></li>
+          <li><a href="#">📋 Điều khoản</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Map -->
+    <div class="footer-map">
+      <h4>📍 Tìm chúng tôi</h4>
+      <div class="map-wrapper">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.4441485529!2d106.6585!3d10.7759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317528cd581cce93%3A0x862b7c31c4f1a53b!2zMjY4IEzDvSBUaMaw4budbmcgS2nhu4d0LCBQ4bupIDEwLCBRdeG6rW4gMTAsIFRow6BuaCBwaOG7kSBI4buTIENow60gTWluaCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1620000000000!5m2!1svi!2s"
+          title="Bản đồ vị trí GDU TechStore"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        ></iframe>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>© 2025 <span>GDU TechStore</span>. Bảo lưu mọi quyền.</p>
+        <nav class="footer-bottom-links" aria-label="Liên kết footer">
+          <a href="#">Chính sách bảo mật</a>
+          <a href="#">Điều khoản sử dụng</a>
+          <a href="#">Cookie</a>
+        </nav>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Toast container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/home.js"></script>
+
+</body>
+</html>

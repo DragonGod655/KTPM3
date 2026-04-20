@@ -1,0 +1,479 @@
+// ============================================
+// GDU TechStore - Contact & Detail Styles
+// ============================================
+
+@import 'variables';
+@import 'mixins';
+
+// ============================================
+// CONTACT PAGE
+// ============================================
+
+.contact-section {
+  background: $color-bg-secondary;
+}
+
+.contact-layout {
+  @include container;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: $spacing-12;
+  padding-bottom: $spacing-16;
+
+  @include respond-to('tablet-down') {
+    grid-template-columns: 1fr;
+  }
+}
+
+// === Contact Info ===
+.contact-info-panel {
+  @include flex(column, flex-start, stretch);
+  gap: $spacing-8;
+
+  h2 {
+    @include gradient-text;
+    margin-bottom: $spacing-3;
+  }
+
+  > p {
+    color: $color-text-secondary;
+    line-height: 1.7;
+    margin-bottom: $spacing-4;
+  }
+}
+
+.contact-cards {
+  @include flex(column, flex-start, stretch);
+  gap: $spacing-4;
+}
+
+.contact-card {
+  @include glass-card(0.04);
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  padding: $spacing-5;
+  @include flex(row, flex-start, center);
+  gap: $spacing-4;
+  transition: all $transition-base;
+
+  &:hover {
+    border-color: rgba(124, 58, 237, 0.3);
+    transform: translateX(4px);
+  }
+
+  .card-icon {
+    width: 48px;
+    height: 48px;
+    background: $gradient-accent;
+    border-radius: $radius-md;
+    @include flex-center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(124, 58, 237, 0.3);
+  }
+
+  .card-content {
+    h4 {
+      font-size: $font-size-sm;
+      color: $color-text-secondary;
+      font-weight: $font-weight-medium;
+      margin-bottom: $spacing-1;
+    }
+
+    p {
+      font-size: $font-size-base;
+      color: $color-text-primary;
+      font-weight: $font-weight-semibold;
+    }
+  }
+}
+
+// === Contact Form ===
+.contact-form-panel {
+  @include glass-card(0.04);
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius-xl;
+  padding: $spacing-8;
+
+  h3 {
+    @include gradient-text;
+    margin-bottom: $spacing-8;
+  }
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $spacing-5;
+
+  @include respond-to('mobile') {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-group {
+  @include flex(column, flex-start, stretch);
+  gap: $spacing-2;
+  margin-bottom: $spacing-5;
+
+  label {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-medium;
+    color: $color-text-secondary;
+
+    .required {
+      color: $color-danger;
+      margin-left: $spacing-1;
+    }
+  }
+
+  .form-control {
+    background: $color-bg-primary;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    padding: $spacing-3 $spacing-4;
+    color: $color-text-primary;
+    font-size: $font-size-sm;
+    font-family: $font-primary;
+    transition: all $transition-base;
+    width: 100%;
+
+    &::placeholder { color: $color-text-muted; }
+
+    &:focus {
+      outline: none;
+      border-color: $color-accent;
+      background: rgba(124, 58, 237, 0.04);
+      box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+    }
+
+    &.is-valid {
+      border-color: $color-success;
+      background: rgba(16, 185, 129, 0.04);
+    }
+
+    &.is-invalid {
+      border-color: $color-danger;
+      background: rgba(239, 68, 68, 0.04);
+    }
+  }
+
+  textarea.form-control {
+    resize: vertical;
+    min-height: 130px;
+    line-height: 1.6;
+  }
+
+  .field-error {
+    font-size: $font-size-xs;
+    color: $color-danger;
+    display: none;
+    gap: $spacing-1;
+    align-items: center;
+
+    &.show {
+      display: flex;
+    }
+  }
+
+  .field-success {
+    font-size: $font-size-xs;
+    color: $color-success;
+    display: none;
+
+    &.show { display: block; }
+  }
+}
+
+.btn-submit {
+  width: 100%;
+  padding: $spacing-4;
+  background: $gradient-accent;
+  color: #fff;
+  border: none;
+  border-radius: $radius-md;
+  font-size: $font-size-base;
+  font-weight: $font-weight-semibold;
+  cursor: pointer;
+  transition: all $transition-base;
+  box-shadow: $shadow-accent;
+  @include flex-center;
+  gap: $spacing-2;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 40px rgba(124, 58, 237, 0.5);
+  }
+
+  &:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+  }
+
+  .spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-top-color: #fff;
+    border-radius: $radius-full;
+    animation: spin 1s linear infinite;
+    display: none;
+  }
+
+  &.loading .spinner { display: block; }
+  &.loading .btn-text { display: none; }
+}
+
+// ============================================
+// DETAIL PAGE
+// ============================================
+
+.detail-section {
+  background: $color-bg-secondary;
+
+  .container {
+    padding-top: $spacing-8;
+    padding-bottom: $spacing-16;
+  }
+}
+
+.breadcrumb {
+  @include flex(row, flex-start, center);
+  gap: $spacing-2;
+  margin-bottom: $spacing-8;
+  flex-wrap: wrap;
+
+  a, span {
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    text-decoration: none;
+    transition: color $transition-fast;
+
+    &:hover { color: $color-accent; }
+
+    &:last-child { color: $color-text-secondary; }
+  }
+
+  .sep { color: $color-surface-2; }
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $spacing-12;
+  align-items: start;
+
+  @include respond-to('tablet-down') {
+    grid-template-columns: 1fr;
+    gap: $spacing-8;
+  }
+}
+
+.detail-gallery {
+  position: sticky;
+  top: 90px;
+
+  @include respond-to('tablet-down') {
+    position: static;
+  }
+
+  .main-image {
+    border-radius: $radius-xl;
+    overflow: hidden;
+    background: $color-surface;
+    border: 1px solid $color-border;
+    aspect-ratio: 4/3;
+    margin-bottom: $spacing-4;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform $transition-slow;
+
+      &:hover { transform: scale(1.03); }
+    }
+  }
+}
+
+.detail-info {
+  @include flex(column, flex-start, stretch);
+  gap: $spacing-5;
+
+  .detail-category {
+    @include flex(row, flex-start, center);
+    gap: $spacing-3;
+  }
+
+  h1 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    line-height: 1.2;
+    margin-bottom: $spacing-2;
+  }
+
+  .detail-rating {
+    @include flex(row, flex-start, center);
+    gap: $spacing-3;
+
+    .rating-score {
+      font-size: $font-size-sm;
+      color: $color-text-secondary;
+    }
+  }
+
+  .detail-price {
+    padding: $spacing-5;
+    background: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+
+    .price-main {
+      font-family: $font-display;
+      font-size: 2rem;
+      font-weight: $font-weight-extrabold;
+      @include gradient-text;
+    }
+
+    .price-note {
+      font-size: $font-size-xs;
+      color: $color-success;
+      margin-top: $spacing-1;
+    }
+  }
+
+  .detail-stock {
+    @include flex(row, flex-start, center);
+    gap: $spacing-2;
+    font-size: $font-size-sm;
+
+    .stock-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: $radius-full;
+      background: $color-success;
+    }
+
+    &.low-stock .stock-dot { background: $color-warning; }
+    &.out-stock .stock-dot { background: $color-danger; }
+  }
+
+  .detail-description {
+    font-size: $font-size-base;
+    color: $color-text-secondary;
+    line-height: 1.7;
+    padding-bottom: $spacing-5;
+    border-bottom: 1px solid $color-border;
+  }
+}
+
+// === Quantity Selector ===
+.add-to-cart-section {
+  @include flex(row, flex-start, center);
+  gap: $spacing-4;
+  flex-wrap: wrap;
+
+  .qty-control {
+    @include flex(row, flex-start, center);
+    background: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: $radius-md;
+    overflow: hidden;
+
+    button {
+      width: 42px;
+      height: 48px;
+      background: transparent;
+      border: none;
+      color: $color-text-secondary;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: all $transition-fast;
+
+      &:hover {
+        background: rgba(124, 58, 237, 0.15);
+        color: $color-accent;
+      }
+
+      &:disabled { opacity: 0.4; cursor: not-allowed; }
+    }
+
+    .qty-val {
+      min-width: 52px;
+      text-align: center;
+      font-size: $font-size-lg;
+      font-weight: $font-weight-bold;
+      color: $color-text-primary;
+      border-left: 1px solid $color-border;
+      border-right: 1px solid $color-border;
+      padding: 0 $spacing-2;
+      line-height: 48px;
+    }
+  }
+
+  .btn-add-to-cart {
+    flex: 1;
+    min-width: 180px;
+    padding: $spacing-3 $spacing-6;
+    background: $gradient-accent;
+    color: #fff;
+    border: none;
+    border-radius: $radius-md;
+    font-size: $font-size-base;
+    font-weight: $font-weight-semibold;
+    cursor: pointer;
+    transition: all $transition-base;
+    box-shadow: $shadow-accent;
+    @include flex-center;
+    gap: $spacing-2;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 40px rgba(124, 58, 237, 0.5);
+    }
+  }
+}
+
+// === Specs Table ===
+.specs-section {
+  h3 {
+    font-size: $font-size-lg;
+    font-weight: $font-weight-semibold;
+    margin-bottom: $spacing-4;
+    @include gradient-text;
+  }
+
+  .specs-table {
+    @include flex(column, flex-start, stretch);
+    gap: 0;
+    border: 1px solid $color-border;
+    border-radius: $radius-lg;
+    overflow: hidden;
+
+    .spec-row {
+      @include flex(row, flex-start, center);
+      border-bottom: 1px solid $color-border;
+
+      &:last-child { border-bottom: none; }
+
+      .spec-key {
+        min-width: 140px;
+        padding: $spacing-3 $spacing-5;
+        background: $color-surface;
+        font-size: $font-size-sm;
+        font-weight: $font-weight-semibold;
+        color: $color-text-muted;
+        border-right: 1px solid $color-border;
+        flex-shrink: 0;
+      }
+
+      .spec-val {
+        padding: $spacing-3 $spacing-5;
+        font-size: $font-size-sm;
+        color: $color-text-primary;
+      }
+    }
+  }
+}

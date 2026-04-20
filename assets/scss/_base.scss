@@ -1,0 +1,333 @@
+// ============================================
+// GDU TechStore - Base Styles
+// ============================================
+
+// === Google Fonts (must be first CSS @import) ===
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700;800&display=swap');
+
+// === SCSS Partials ===
+@import 'variables';
+@import 'mixins';
+
+
+// === CSS Custom Properties ===
+:root {
+  --color-bg-primary: #{$color-bg-primary};
+  --color-bg-secondary: #{$color-bg-secondary};
+  --color-surface: #{$color-surface};
+  --color-surface-2: #{$color-surface-2};
+  --color-accent: #{$color-accent};
+  --color-accent-2: #{$color-accent-2};
+  --color-text-primary: #{$color-text-primary};
+  --color-text-secondary: #{$color-text-secondary};
+  --color-border: #{$color-border};
+  --shadow-md: #{$shadow-md};
+  --radius-md: #{$radius-md};
+  --transition-base: #{$transition-base};
+}
+
+// === Reset ===
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%; // Vendor prefix after standard
+  -moz-text-size-adjust: 100%;
+}
+
+body {
+  font-family: $font-primary;
+  font-size: $font-size-base;
+  font-weight: $font-weight-regular;
+  color: $color-text-primary;
+  background-color: $color-bg-primary;
+  line-height: 1.6;
+  min-height: 100vh;
+  @include scrollbar;
+}
+
+// === Semantic Elements ===
+main {
+  min-height: calc(100vh - 80px - 320px);
+}
+
+section {
+  padding: $spacing-20 0;
+}
+
+article {
+  display: block;
+}
+
+// === Typography ===
+h1, h2, h3, h4, h5, h6 {
+  font-family: $font-display;
+  font-weight: $font-weight-bold;
+  line-height: 1.2;
+  color: $color-text-primary;
+}
+
+h1 { font-size: clamp(2rem, 5vw, $font-size-5xl); }
+h2 { font-size: clamp(1.5rem, 3vw, $font-size-4xl); }
+h3 { font-size: clamp(1.25rem, 2vw, $font-size-3xl); }
+h4 { font-size: $font-size-xl; }
+h5 { font-size: $font-size-lg; }
+h6 { font-size: $font-size-base; }
+
+p { color: $color-text-secondary; line-height: 1.7; }
+
+a {
+  color: $color-accent;
+  text-decoration: none;
+  transition: color $transition-fast;
+  &:hover { color: $color-accent-2; }
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+ul, ol { list-style: none; }
+
+button {
+  font-family: $font-primary;
+  cursor: pointer;
+}
+
+input, textarea, select {
+  font-family: $font-primary;
+}
+
+// === Global Utility Classes ===
+.container {
+  @include container;
+}
+
+.btn {
+  @include btn-base;
+}
+
+.btn-primary {
+  @include btn-base;
+  background: $gradient-accent;
+  color: #fff;
+  box-shadow: $shadow-accent;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 40px rgba(124, 58, 237, 0.5);
+    color: #fff;
+  }
+
+  &:active { transform: translateY(0); }
+}
+
+.btn-outline {
+  @include btn-base;
+  background: transparent;
+  color: $color-accent;
+  border: 1px solid $color-accent;
+
+  &:hover {
+    background: rgba(124, 58, 237, 0.1);
+    color: $color-accent;
+  }
+}
+
+.btn-danger {
+  @include btn-base;
+  background: rgba(239, 68, 68, 0.15);
+  color: $color-danger;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+
+  &:hover {
+    background: $color-danger;
+    color: #fff;
+  }
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: $spacing-12;
+
+  h2 {
+    @include gradient-text;
+    margin-bottom: $spacing-4;
+  }
+
+  p {
+    font-size: $font-size-lg;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: $spacing-1 $spacing-3;
+  border-radius: $radius-full;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-semibold;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge-laptop {
+  background: rgba(6, 182, 212, 0.15);
+  color: $color-accent-2;
+  border: 1px solid rgba(6, 182, 212, 0.3);
+}
+
+.badge-phone {
+  background: rgba(124, 58, 237, 0.15);
+  color: $color-accent;
+  border: 1px solid rgba(124, 58, 237, 0.3);
+}
+
+// === Stars ===
+.stars {
+  color: $color-accent-3;
+  font-size: $font-size-sm;
+}
+
+// === Toast Notifications ===
+.toast-container {
+  position: fixed;
+  bottom: $spacing-6;
+  right: $spacing-6;
+  z-index: $z-toast;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-3;
+}
+
+.toast {
+  @include glass-card(0.15);
+  padding: $spacing-4 $spacing-6;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  font-weight: $font-weight-medium;
+  min-width: 280px;
+  animation: slideInRight 0.3s ease forwards;
+  display: flex;
+  align-items: center;
+  gap: $spacing-3;
+
+  &.toast-success {
+    border-color: rgba(16, 185, 129, 0.4);
+    color: $color-success;
+  }
+
+  &.toast-error {
+    border-color: rgba(239, 68, 68, 0.4);
+    color: $color-danger;
+  }
+
+  &.fade-out {
+    animation: slideOutRight 0.3s ease forwards;
+  }
+}
+
+// === Empty State ===
+.empty-state {
+  @include flex-center;
+  flex-direction: column;
+  gap: $spacing-4;
+  padding: $spacing-20;
+  text-align: center;
+
+  .empty-icon {
+    font-size: 4rem;
+    opacity: 0.3;
+  }
+
+  h3 { color: $color-text-secondary; }
+
+  p { color: $color-text-muted; }
+}
+
+// === Loading Skeleton ===
+.skeleton {
+  background: linear-gradient(90deg,
+    $color-surface 25%,
+    $color-surface-2 50%,
+    $color-surface 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: $radius-md;
+}
+
+// === Page Header ===
+.page-header {
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.08) 0%, transparent 100%);
+  padding: $spacing-16 0 $spacing-8;
+  text-align: center;
+  border-bottom: 1px solid $color-border;
+
+  h1 {
+    @include gradient-text;
+    margin-bottom: $spacing-3;
+  }
+
+  p { color: $color-text-secondary; }
+}
+
+// === Keyframe Animations ===
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideOutRight {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+  to {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(124, 58, 237, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(124, 58, 237, 0.7); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

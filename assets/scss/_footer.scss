@@ -1,0 +1,256 @@
+// ============================================
+// GDU TechStore - Footer Styles
+// ============================================
+
+@import 'variables';
+@import 'mixins';
+
+.footer {
+  background: $color-bg-primary;
+  border-top: 1px solid $color-border;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: $gradient-accent;
+    opacity: 0.5;
+  }
+}
+
+.footer-top {
+  @include container;
+  padding-top: $spacing-16;
+  padding-bottom: $spacing-10;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: $spacing-10;
+
+  @include respond-to('tablet') {
+    grid-template-columns: 1fr 1fr;
+    gap: $spacing-8;
+  }
+
+  @include respond-to('mobile') {
+    grid-template-columns: 1fr;
+    gap: $spacing-8;
+  }
+}
+
+// === Footer Brand ===
+.footer-brand {
+  .footer-logo {
+    @include flex(row, flex-start, center);
+    gap: $spacing-3;
+    margin-bottom: $spacing-4;
+
+    .logo-icon {
+      width: 40px;
+      height: 40px;
+      background: $gradient-accent;
+      border-radius: $radius-md;
+      @include flex-center;
+      font-size: 1.2rem;
+    }
+
+    .brand-name {
+      font-family: $font-display;
+      font-size: $font-size-xl;
+      font-weight: $font-weight-extrabold;
+      @include gradient-text;
+    }
+  }
+
+  p {
+    font-size: $font-size-sm;
+    color: $color-text-muted;
+    line-height: 1.7;
+    max-width: 280px;
+    margin-bottom: $spacing-6;
+  }
+
+  .contact-info {
+    @include flex(column, flex-start, flex-start);
+    gap: $spacing-3;
+
+    .contact-item {
+      @include flex(row, flex-start, center);
+      gap: $spacing-3;
+      font-size: $font-size-sm;
+      color: $color-text-muted;
+
+      .contact-icon {
+        width: 32px;
+        height: 32px;
+        background: $color-surface;
+        border-radius: $radius-sm;
+        @include flex-center;
+        color: $color-accent;
+        font-size: 0.85rem;
+        flex-shrink: 0;
+      }
+
+      &:hover .contact-icon {
+        background: rgba(124, 58, 237, 0.15);
+      }
+    }
+  }
+}
+
+// === Footer Columns ===
+.footer-col {
+  h4 {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-text-primary;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: $spacing-5;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -$spacing-2;
+      left: 0;
+      width: 24px;
+      height: 2px;
+      background: $gradient-accent;
+      border-radius: $radius-full;
+    }
+  }
+
+  ul {
+    @include flex(column, flex-start, flex-start);
+    gap: $spacing-3;
+
+    li a {
+      font-size: $font-size-sm;
+      color: $color-text-muted;
+      text-decoration: none;
+      transition: all $transition-fast;
+      @include flex(row, flex-start, center);
+      gap: $spacing-2;
+
+      &::before {
+        content: '›';
+        color: $color-accent;
+        opacity: 0;
+        transition: opacity $transition-fast, transform $transition-fast;
+        transform: translateX(-4px);
+      }
+
+      &:hover {
+        color: $color-text-primary;
+        padding-left: $spacing-3;
+
+        &::before {
+          opacity: 1;
+          transform: translateX(0);
+        }
+      }
+    }
+  }
+}
+
+// === Social Links ===
+.social-links {
+  @include flex(row, flex-start, center);
+  gap: $spacing-3;
+  margin-top: $spacing-5;
+
+  .social-link {
+    width: 40px;
+    height: 40px;
+    border-radius: $radius-md;
+    background: $color-surface;
+    border: 1px solid $color-border;
+    @include flex-center;
+    color: $color-text-muted;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: all $transition-base;
+
+    &:hover {
+      transform: translateY(-3px);
+      background: $gradient-accent;
+      color: #fff;
+      border-color: transparent;
+      box-shadow: 0 8px 20px rgba(124, 58, 237, 0.3);
+    }
+  }
+}
+
+// === Map Section ===
+.footer-map {
+  @include container;
+  padding-bottom: $spacing-10;
+
+  h4 {
+    font-size: $font-size-sm;
+    font-weight: $font-weight-semibold;
+    color: $color-text-secondary;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    margin-bottom: $spacing-4;
+  }
+
+  .map-wrapper {
+    border-radius: $radius-lg;
+    overflow: hidden;
+    border: 1px solid $color-border;
+    height: 220px;
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      filter: grayscale(80%) invert(90%);
+      opacity: 0.8;
+    }
+  }
+}
+
+// === Footer Bottom ===
+.footer-bottom {
+  border-top: 1px solid $color-border;
+  padding: $spacing-5 0;
+
+  .footer-bottom-inner {
+    @include container;
+    @include flex(row, space-between, center);
+    flex-wrap: wrap;
+    gap: $spacing-4;
+
+    @include respond-to('mobile') {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+
+  p {
+    font-size: $font-size-xs;
+    color: $color-text-muted;
+
+    span { @include gradient-text; font-weight: $font-weight-semibold; }
+  }
+
+  .footer-bottom-links {
+    @include flex(row, flex-end, center);
+    gap: $spacing-4;
+
+    a {
+      font-size: $font-size-xs;
+      color: $color-text-muted;
+      text-decoration: none;
+      transition: color $transition-fast;
+
+      &:hover { color: $color-accent; }
+    }
+  }
+}

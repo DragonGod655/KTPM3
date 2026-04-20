@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Liên hệ GDU TechStore – Gửi tin nhắn, tư vấn sản phẩm, hỗ trợ kỹ thuật. Chúng tôi luôn sẵn sàng phục vụ bạn." />
+  <title>Liên hệ – GDU TechStore</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" role="banner">
+    <div class="header-inner">
+
+      <a href="index.html" class="logo" aria-label="GDU TechStore - Trang chủ">
+        <div class="logo-icon">⚡</div>
+        <div class="logo-text">
+          <span class="brand-name">GDU TechStore</span>
+          <span class="brand-sub">Premium Technology</span>
+        </div>
+      </a>
+
+      <nav id="main-nav" class="nav" role="navigation" aria-label="Menu chính">
+        <a href="index.html" class="nav-link">Trang chủ</a>
+        <a href="products.html" class="nav-link">Sản phẩm</a>
+        <a href="cart.html" class="nav-link">Giỏ hàng</a>
+        <a href="contact.html" class="nav-link">Liên hệ</a>
+        <a href="register.html" class="nav-link" style="background:var(--gradient-accent);color:#fff;border-radius:9999px">Đăng ký</a>
+      </nav>
+
+      <div class="header-right">
+        <div class="search-bar" role="search">
+          <span class="search-icon">🔍</span>
+          <input type="search" class="search-bar-input" id="header-search" placeholder="Tìm kiếm..." aria-label="Tìm kiếm" />
+        </div>
+        <a href="cart.html" class="cart-btn" id="cart-btn" aria-label="Giỏ hàng">
+          🛒
+          <span class="cart-count" id="cart-count" aria-live="polite">0</span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <div class="container">
+        <h1>Liên hệ với chúng tôi</h1>
+        <p>Chúng tôi luôn sẵn sàng hỗ trợ bạn 24/7</p>
+      </div>
+    </div>
+
+    <section class="contact-section">
+      <div class="contact-layout" style="padding-top:2rem">
+
+        <!-- Contact Info Panel -->
+        <aside class="contact-info-panel" aria-label="Thông tin liên hệ">
+
+          <div>
+            <h2>Chúng tôi ở đây<br/>để giúp bạn</h2>
+            <p style="margin-top:0.75rem">
+              Có câu hỏi về sản phẩm? Cần tư vấn hay hỗ trợ kỹ thuật? Đội ngũ chuyên gia của GDU TechStore luôn sẵn sàng giải đáp.
+            </p>
+          </div>
+
+          <!-- Contact Cards -->
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="card-icon" aria-hidden="true">📍</div>
+              <div class="card-content">
+                <h4>Địa chỉ</h4>
+                <address style="font-style:normal">
+                  <p>268 Lý Thường Kiệt, P.14, Q.10<br/>TP. Hồ Chí Minh</p>
+                </address>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="card-icon" aria-hidden="true">📞</div>
+              <div class="card-content">
+                <h4>Hotline</h4>
+                <p><a href="tel:1900636465" style="color:var(--color-text-primary)">1900 636 465</a></p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="card-icon" aria-hidden="true">✉</div>
+              <div class="card-content">
+                <h4>Email</h4>
+                <p><a href="mailto:support@gdutechstore.vn" style="color:var(--color-text-primary)">support@gdutechstore.vn</a></p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <div class="card-icon" aria-hidden="true">🕐</div>
+              <div class="card-content">
+                <h4>Giờ làm việc</h4>
+                <p>Thứ 2 – Chủ nhật: 8:00 – 21:00</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social Links -->
+          <div>
+            <p style="font-size:0.875rem;color:var(--color-text-muted);margin-bottom:1rem">Theo dõi chúng tôi:</p>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Facebook">f</a>
+              <a href="#" class="social-link" aria-label="Instagram">📸</a>
+              <a href="#" class="social-link" aria-label="YouTube">▶</a>
+              <a href="#" class="social-link" aria-label="TikTok">𝒕</a>
+              <a href="#" class="social-link" aria-label="Zalo">Z</a>
+            </div>
+          </div>
+
+        </aside>
+
+        <!-- Contact Form -->
+        <section class="contact-form-panel" aria-labelledby="form-heading">
+          <h3 id="form-heading">📝 Gửi tin nhắn cho chúng tôi</h3>
+
+          <form id="contact-form" novalidate aria-label="Form liên hệ">
+
+            <!-- Row 1: Họ tên + Email -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="field-fullname">
+                  Họ và tên <span class="required" aria-label="trường bắt buộc">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="field-fullname"
+                  name="fullname"
+                  class="form-control"
+                  placeholder="Nguyễn Văn A"
+                  autocomplete="name"
+                  aria-required="true"
+                  aria-describedby="error-fullname"
+                />
+                <span class="field-error" id="error-fullname" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="field-email">
+                  Email <span class="required" aria-label="trường bắt buộc">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="field-email"
+                  name="email"
+                  class="form-control"
+                  placeholder="example@email.com"
+                  autocomplete="email"
+                  aria-required="true"
+                  aria-describedby="error-email"
+                />
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="form-group">
+              <label for="field-phone">
+                Số điện thoại <span class="required" aria-label="trường bắt buộc">*</span>
+              </label>
+              <input
+                type="tel"
+                id="field-phone"
+                name="phone"
+                class="form-control"
+                placeholder="0912 345 678"
+                autocomplete="tel"
+                aria-required="true"
+                aria-describedby="error-phone"
+              />
+              <span class="field-error" id="error-phone" role="alert"></span>
+            </div>
+
+            <!-- Subject -->
+            <div class="form-group">
+              <label for="field-subject">Chủ đề</label>
+              <select id="field-subject" name="subject" class="form-control" aria-label="Chọn chủ đề liên hệ">
+                <option value="">-- Chọn chủ đề --</option>
+                <option value="product">Tư vấn sản phẩm</option>
+                <option value="warranty">Bảo hành & Sửa chữa</option>
+                <option value="order">Đặt hàng & Giao hàng</option>
+                <option value="return">Đổi trả hàng</option>
+                <option value="other">Khác</option>
+              </select>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="field-message">
+                Nội dung <span class="required" aria-label="trường bắt buộc">*</span>
+              </label>
+              <textarea
+                id="field-message"
+                name="message"
+                class="form-control"
+                rows="5"
+                placeholder="Nhập nội dung tin nhắn của bạn (ít nhất 10 ký tự)..."
+                aria-required="true"
+                aria-describedby="error-message"
+              ></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <!-- Privacy Checkbox -->
+            <div class="form-group">
+              <label class="checkbox-item" style="cursor:pointer">
+                <input type="checkbox" id="field-privacy" aria-label="Đồng ý chính sách bảo mật" />
+                <span class="checkbox-label" style="font-size:0.8rem;color:var(--color-text-muted)">
+                  Tôi đồng ý với
+                  <a href="#" style="color:var(--color-accent)">Chính sách bảo mật</a>
+                  của GDU TechStore
+                </span>
+              </label>
+            </div>
+
+            <button type="submit" id="btn-contact-submit" class="btn-submit" aria-label="Gửi tin nhắn">
+              <span class="spinner" aria-hidden="true"></span>
+              <span class="btn-text">📨 Gửi tin nhắn</span>
+            </button>
+
+          </form>
+        </section>
+
+      </div>
+    </section>
+
+    <!-- Map Section -->
+    <section aria-labelledby="map-heading" style="padding:0 0 4rem">
+      <div class="container">
+        <h2 id="map-heading" style="font-size:1.25rem;color:var(--color-text-secondary);margin-bottom:1rem;text-transform:uppercase;letter-spacing:0.05em">
+          📍 Tìm chúng tôi trên bản đồ
+        </h2>
+        <div class="map-wrapper" style="height:320px">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.4441485529!2d106.6585!3d10.7759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317528cd581cce93%3A0x862b7c31c4f1a53b!2zMjY4IEzDvSBUaMaw4budbmcgS2lldCwgUGjGsOG7nW5nIDE0LCBRdeG6rW4gMTAsIFRow6BuaCBwaOG7kSBI4buTIENow60gTWluaCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1620000000000!5m2!1svi!2s"
+            title="Bản đồ vị trí GDU TechStore tại 268 Lý Thường Kiệt, Q.10, TP.HCM"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon">⚡</div>
+          <span class="brand-name">GDU TechStore</span>
+        </div>
+        <p>Cửa hàng công nghệ uy tín hàng đầu Việt Nam.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Facebook">f</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Sản phẩm</h4>
+        <ul>
+          <li><a href="products.html">💻 Laptop</a></li>
+          <li><a href="products.html">📱 Điện thoại</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Hỗ trợ</h4>
+        <ul>
+          <li><a href="contact.html">📞 Liên hệ</a></li>
+          <li><a href="#">🔄 Đổi trả</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Về chúng tôi</h4>
+        <ul>
+          <li><a href="#">🏢 Giới thiệu</a></li>
+          <li><a href="#">💼 Tuyển dụng</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-bottom-inner">
+        <p>© 2025 <span>GDU TechStore</span>. Bảo lưu mọi quyền.</p>
+        <nav class="footer-bottom-links">
+          <a href="#">Chính sách bảo mật</a>
+          <a href="#">Điều khoản</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+  <script type="module" src="assets/js/contact.js"></script>
+
+</body>
+</html>
